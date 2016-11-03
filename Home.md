@@ -14,6 +14,6 @@ GitHub를 이용한 협업 연습 저장소의 위키!
 * 용어2
 * 용어 2-1
 #문서링크
-[Test1] (https://github.com/id/git_sourcetree(저장소명)/wiki/Test1)
-[테스트링크] (https://github.com/id/git_test(저장소명))
-[미생성된문서] (https://github.com/id/git_sourcetree/wiki/미생성된문서)
+[Test1] (https://github.com/dudgkr114/git_sourcetree/wiki/Test1)
+[테스트링크] (https://github.com/dudgkr114/git_test)
+[미생성된문서] (https://github.com/dudgkr114/git_sourcetree/wiki/미생성된문서)
